@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/emiliaprotocol/emilia-protocol/security/advisories/new
+    about: Never disclose suspected vulnerabilities in a public issue.
+  - name: Public due-diligence evidence
+    url: https://github.com/emiliaprotocol/emilia-protocol/blob/main/DUE_DILIGENCE.md
+    about: Review current evidence and claim boundaries before opening a question.
